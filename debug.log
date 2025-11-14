@@ -1,0 +1,2 @@
+[18596:18600:1114/101718.630:INFO:electron\shell\app\electron_main_delegate.cc:532] #### AhaElectron (relauncher)  Startup #### cmd:  --no-sandbox
+[18596:18600:1114/101718.832:INFO:electron\shell\app\electron_main_delegate.cc:293] #### AhaElectron (relauncher)  Shutdown ####
